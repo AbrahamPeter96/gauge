@@ -1,0 +1,19 @@
+{
+  "computerVision": {
+    "title": "Computer Vision",
+    "features": [
+      {
+        "title": "Advanced AI Software",
+        "description": "Unified platform for end-to-end ML Ops."
+      },
+      {
+        "title": "State-of-the-Art Machine Learning",
+        "description": "Leverage machine learning strategies to accelerate and strategically approach data annotation."
+      },
+      {
+        "title": "Human-in-the-Loop Expertise",
+        "description": "Leverage subject matter experts with decades of experience and clearance for annotation strategies."
+      }
+    ]
+  }
+}

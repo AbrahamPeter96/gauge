@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "heading": "Transforming Public \n Service with AI",
+    "description": "Gauge provides solutions to fine-tune computer vision algorithms and deploy AI agents designed for public sector missions.",
+    "images": [
+      "/government/publicc/public1.png",
+      "/government/publicc/public2.png",
+      "/government/publicc/public3.png",
+      "/government/publicc/public4.png",
+      "/government/publicc/public5.png" 
+    ]
+  },
+  "sections": [
+    {
+      "title": "Acquisition, Procurement & Contracting",
+      "points": [
+        "Acquisition, and Compliance",
+        "Procurement and lifecycle management",
+        "Contract management, fraud investigation",
+        "Budget analysis, UFR funding allocation"
+      ],
+      "image": "/government/publicc/public4.png"
+    },
+    {
+      "title": "Mission Planning & Operations",
+      "points": [
+        "COA (Course of Action) Development",
+        "Planning exercises, wargaming",
+        "Command and Control, GIDE, JADC2, Air operations command anywhere",
+        "Ground Autonomy"
+      ],
+      "image": "/government/publicc/public5.png"
+    },
+    {
+      "title": "Intelligence, Surveillance, and Reconnaissance (ISR)",
+      "points": [
+        "Multi-int analysis, all source, economic analysis, intelligence reporting",
+        "AOR (Area of Responsibility) Analysis",
+        "Threat assessment & targeting support"
+      ]
+    },
+    {
+      "title": "Cyber and Security Operations",
+      "points": [
+        "Defensive Cyber Ops",
+        "Threat Detection",
+        "Perimeter Security",
+        "Personnel screening"
+      ]
+    },
+    {
+      "title": "Enterprise Support & Back Office",
+      "points": [
+        "Logistics & supply chain management",
+        "Human resources & personnel management",
+        "Document & knowledge support",
+        "Legal & Compliance",
+        "Training & organizational readiness"
+      ]
+    }
+  ]
+}

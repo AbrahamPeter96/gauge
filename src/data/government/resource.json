@@ -1,0 +1,71 @@
+{
+  "resourcesSection": {
+    "subheading": "RESOURCES",
+    "title": "Learn More About Our Public Sector Capabilities",
+    "cards": [
+      {
+        "category": "Customer Blog",
+        "title": "Machine Perception for Human Protection: Creating Vision Algorithms for the DoD",
+        "link": "/Components/Government/blogsResource/blogA", 
+        "imageSrc": "/government/resources/blog1.png",
+        "imageAlt": "AI systems detecting targets on naval vessels"
+      },
+      {
+        "category": "Blog",
+        "title": "Introducing Thunderforge: AI for American Defense",
+        "link": "/blog/thunderforge-ai-for-american-defense",
+        "imageSrc": "/government/resources/blog2.png",
+        "imageAlt": "Gauge, Anduril, and Microsoft logos"
+      },
+      {
+        "category": "Blog",
+        "title": "Gauge AI & Center for Strategic and International Studies (CSIS) Introduce Data-Centric AI",
+        "link": "/blog/Gauge-csis-data-centric-ai",
+        "imageSrc": "/government/resources/blog3.png",
+        "imageAlt": "Gauge and CSIS logos"
+      },
+      {
+        "category": "Blog",
+        "title": "Introducing the Gauge AI and University of Missouri - St. Louis Partnership",
+        "link": "/blog/Gauge-umsl-partnership",
+        "imageSrc": "/government/resources/blog4.png",
+        "imageAlt": "Gauge and UMSL logos"
+      },
+      {
+        "category": "Blog",
+        "title": "Gauge AI's Proposal for the U.S. AI Action Plan",
+        "link": "/blog/ai-action-plan",
+        "imageSrc": "/government/resources/blog5.png",
+        "imageAlt": "3D model of the White House"
+      },
+      {
+        "category": "Blog",
+        "title": "Gauge AI products approved for purchase on AWS Marketplace for the Public Sector",
+        "link": "/blog/aws-marketplace",
+        "imageSrc": "/government/resources/blog6.png",
+        "imageAlt": "Gauge logo powered by AWS"
+      },
+      {
+        "category": "Blog",
+        "title": "Gauge Public Sector: Building on Our Progress in 2025",
+        "link": "/blog/progress-in-2025",
+        "imageSrc": "/government/resources/blog7.png",
+        "imageAlt": "U.S. Capitol Building at night"
+      },
+      {
+        "category": "Blog",
+        "title": "Defense Llama: The LLM Purpose-Built for American National Security",
+        "link": "/blog/defense-llama",
+        "imageSrc": "/government/resources/blog8.jpg",
+        "imageAlt": "Gauge Defense Llama logo"
+      },
+      {
+        "category": "Blog",
+        "title": "Gauge AI chosen by the U.S. Army for Robotic Combat Vehicle Program",
+        "link": "/blog/robotic-combat-vehicle",
+        "imageSrc": "/government/resources/blog9.jpg",
+        "imageAlt": "Military Robotic Combat Vehicle"
+      }
+    ]
+  }
+}

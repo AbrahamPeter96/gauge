@@ -1,0 +1,24 @@
+{
+  "provenPerformance": {
+    "subheading": "WHY Gauge",
+    "title": "Proven Performance",
+    "description": "Achieve model precision and accuracy with high-quality data and combine with advanced AI software and subject matter expertise.",
+    "features": [
+      {
+        "icon": "/icons/ai_native.svg", 
+        "title": "AI-native",
+        "details": "Gauge partners with leading AI labs and Fortune 500 enterprises to accelerate their AI initiatives - bringing the same expertise and rigor to our work in defense."
+      },
+      {
+        "icon": "/icons/proven_experience.svg", 
+        "title": "Proven experience",
+        "details": "DoD organizations including the US Air Force and DIU trust Gauge with their most forward leaning AI initiatives including Thunderforge and Autonomous Perimeter Security."
+      },
+      {
+        "icon": "/icons/software_people.svg", 
+        "title": "Software and People",
+        "details": "Gauge embeds our solutions with human expertise to ensure accuracy, adaptability, mission readiness, and meet the unique demands of defense operations."
+      }
+    ]
+  }
+}

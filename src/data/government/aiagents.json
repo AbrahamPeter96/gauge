@@ -1,0 +1,17 @@
+{
+  "section": {
+    "tag": "Capabilities",
+    "title": "Advanced, Mission-Ready AI Solutions",
+    "description": "Commercially-proven, government tested capabilities to power AI Agents and Computer Vision models",
+    "image": "/government/aiagent/aiagent.png",
+    "content": {
+      "heading": "AI Agents",
+      "points": [
+        "Mission-built to support every level of operations for dominant decision advantage with minimal intervention.",
+        "Designed to interact and Gauge with one another, including decomposable reasoning and integration with external data and systems.",
+        "Access leading commercial and fine-tuned models on CUI, SIPR, and TS."
+      ],
+      "linkText": "Learn more →"
+    }
+  }
+}

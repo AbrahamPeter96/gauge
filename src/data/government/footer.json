@@ -1,0 +1,158 @@
+{
+  "sections": [
+    {
+      "title": "PRODUCTS",
+      "links": [
+        {
+          "label": "Gauge Data Engine",
+          "href": "/gauge-data-engineer/"
+        },
+        {
+          "label": "Gauge GenAI Platform",
+          "href": "#"
+        },
+        {
+          "label": "Gauge Donovan",
+          "href": "/gauge-donovan/"
+        }
+      ]
+    },
+    {
+      "title": "COMPANY",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Careers",
+          "href": "#"
+        },
+        {
+          "label": "Security",
+          "href": "#"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        }
+      ]
+    },
+    {
+      "title": "RESOURCES",
+      "links": [
+        {
+          "label": "Blog",
+          "href": "#"
+        },
+        {
+          "label": "Contact Us",
+          "href": "contact"
+        },
+        {
+          "label": "Customers",
+          "href": "#"
+        },
+        {
+          "label": "Events",
+          "href": "#"
+        },
+        {
+          "label": "Documentation",
+          "href": "#"
+        },
+        {
+          "label": "Guides",
+          "href": "#"
+        },
+        {
+          "label": "Community",
+          "href": "#"
+        },
+        {
+          "label": "AI Readiness Report 2024",
+          "href": "#"
+        },
+        {
+          "label": "Research",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "title": "GUIDES",
+      "links": [
+        {
+          "label": "Data Labeling",
+          "href": "#"
+        },
+        {
+          "label": "ML Model Training",
+          "href": "#"
+        },
+        {
+          "label": "Diffusion Models",
+          "href": "#"
+        },
+        {
+          "label": "Guide to AI for eCommerce",
+          "href": "#"
+        },
+        {
+          "label": "Computer Vision Applications",
+          "href": "#"
+        },
+        {
+          "label": "Large LanGauge Models",
+          "href": "#"
+        }
+      ]
+    }
+  ],
+  "government": {
+    "title": "GOVERNMENT",
+    "links": [
+      {
+        "label": "Public Sector",
+        "href": "#"
+      }
+    ]
+  },
+  "social": {
+    "title": "FOLLOW US",
+    "links": [
+      {
+        "label": "Twitter",
+        "icon": "twitter",
+        "href": "#"
+      },
+      {
+        "label": "Facebook",
+        "icon": "facebook",
+        "href": "#"
+      },
+      {
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "href": "https://www.linkedin.com/company/togaugeai/"
+      }
+    ]
+  },
+  "bottom": {
+    "copyright": "Copyright © 2025 Gauge AI, Inc. All rights reserved.",
+    "links": [
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      }
+    ]
+  }
+}

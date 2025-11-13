@@ -1,0 +1,18 @@
+{ 
+  "title": "Public Sector",
+  "description": "Gauge powers key computer vision and agentic GenAI programs across the Department of Defense, Intelligence Community, and Federal Civilian agencies.",
+  "buttonText": "Book a Demo →",
+  "buttonLink": "/demo",
+  "chatMessages": [
+    {
+      "id": 1,
+      "type": "user",
+      "content": "Based on the latest multi-INT and open-source reporting, what indicators suggest near-term escalation risks in Europe over the next 72 hours?"
+    },
+    {
+      "id": 2,
+      "type": "ai",
+      "content": "Assessment: There is a moderate risk of near-term escalation in Eastern Europe, specifically along the Baltic Sea corridor and Kaliningrad region, driven by recent Russian military posturing, disinformation campaigns, and NATO force movements."
+    }
+  ]
+}

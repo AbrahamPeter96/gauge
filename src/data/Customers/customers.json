@@ -1,0 +1,41 @@
+{
+  "customersPage": {
+    "heading": "Leading Organizations Build with Gauge",
+    "intro": "Trusted by top companies across industries to accelerate innovation with world-class AI infrastructure and data solutions.",
+    "heroImage": "/Customer/CustomerHero.png",
+    "heroAlt": "Collage of enterprise AI and data teams",
+    "testimonials": [
+      {
+        "quote": "Gauge helped us dramatically improve data labeling speed and accuracy for our AI research.",
+        "author": "AI Director, Global Automotive Leader"
+      },
+      {
+        "quote": "With Gauge’s platform, we moved from prototype to production AI models 3x faster.",
+        "author": "Head of Data Science, Fortune 500 Company"
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Empowering Intelligent Automation with GM",
+        "description": "See how GM uses Gauge’s platform to improve autonomous vehicle performance and reliability.",
+        "imageSrc": "/customers/case-gm.jpg",
+        "alt": "GM self-driving car",
+        "link": "/customers/case-gm"
+      },
+      {
+        "title": "Transforming Healthcare with Mayo Clinic",
+        "description": "How Mayo Clinic leverages Gauge’s AI solutions to accelerate medical imaging research.",
+        "imageSrc": "/customers/case-mayo.jpg",
+        "alt": "Mayo Clinic AI team",
+        "link": "/customers/case-mayo"
+      },
+      {
+        "title": "Cohere Gauges LLM Training with Gauge Data Engine",
+        "description": "Cohere partnered with Gauge to enhance their LLM models through better-curated data pipelines.",
+        "imageSrc": "/customers/case-cohere.jpg",
+        "alt": "Cohere and Gauge AI logos",
+        "link": "/customers/case-cohere"
+      }
+    ]
+  }
+}
