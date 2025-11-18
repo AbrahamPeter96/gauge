@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Book a Demo - See Gauge AI Solutions in Action",
     description:
       "Schedule a personalized demo with our AI experts. See how Gauge can transform your business.",
-    url: "https://gauge.ai/demo",
+    url: "https://gauge.to/demo",
     type: "website",
     images: [
       {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     images: ["/images/og-demo.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/demo",
+    canonical: "https://gauge.to/demo",
   },
   robots: {
     index: true,

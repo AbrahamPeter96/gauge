@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Customer Success Stories - Gauge AI Case Studies",
     description:
       "See how leading organizations use Gauge AI to drive innovation. Customer success stories and testimonials.",
-    url: "https://gauge.ai/customers",
+    url: "https://gauge.to/customers",
     type: "website",
     images: [
       {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     images: ["/images/og-customers.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/customers",
+    canonical: "https://gauge.to/customers",
   },
 };
 

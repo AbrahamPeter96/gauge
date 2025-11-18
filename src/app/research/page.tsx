@@ -1,11 +1,11 @@
-import { Metadata } from 'next'
-import FinalCTATrustSection from '@/components/Enterprise/FinalCTA'
-import CareersSection from '@/components/Research/CareersSection'
-import LLMLeaderboardsSection from '@/components/Research/LLMLeaderboardsSection'
-import NewsCarousel from '@/components/Research/NewsCarousel'
-import ResearchGrid from '@/components/Research/ResearchGrid'
-import ResearchSection from '@/components/Research/ResearchSection'
-import React from 'react'
+import { Metadata } from "next";
+import FinalCTATrustSection from "@/components/Enterprise/FinalCTA";
+import CareersSection from "@/components/Research/CareersSection";
+import LLMLeaderboardsSection from "@/components/Research/LLMLeaderboardsSection";
+import NewsCarousel from "@/components/Research/NewsCarousel";
+import ResearchGrid from "@/components/Research/ResearchGrid";
+import ResearchSection from "@/components/Research/ResearchSection";
+import React from "react";
 
 export const metadata: Metadata = {
   title: "AI Research & Innovation - Gauge Labs",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "AI Research & Innovation - Gauge Labs",
     description:
       "Explore cutting-edge AI research from Gauge Labs. LLM leaderboards, frontier research, and AI breakthroughs.",
-    url: "https://gauge.ai/research",
+    url: "https://gauge.to/research",
     type: "website",
     images: [
       {
@@ -36,21 +36,21 @@ export const metadata: Metadata = {
     images: ["/images/og-research.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/research",
+    canonical: "https://gauge.to/research",
   },
 };
 
 function page() {
   return (
     <>
-    <ResearchSection/>
-    <ResearchGrid/>
-    <LLMLeaderboardsSection/>
-    <CareersSection/>
-    <NewsCarousel/>
-    <FinalCTATrustSection/>
+      <ResearchSection />
+      <ResearchGrid />
+      <LLMLeaderboardsSection />
+      <CareersSection />
+      <NewsCarousel />
+      <FinalCTATrustSection />
     </>
-  )
+  );
 }
 
-export default page
+export default page;

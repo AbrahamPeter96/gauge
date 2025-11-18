@@ -12,16 +12,16 @@ import HeroSection from "@/components/Home/HeroSection";
 import PoweringFrontierAI from "@/components/Home/PoweringFrontierAI";
 
 export const metadata: Metadata = {
-  title: "Gauge - Enterprise AI Solutions & Data Engineering Platform",
+  title: "Gauge AI: Accelerate the Development of AI Applications",
   description:
-    "Transform your business with Gauge's enterprise-grade AI solutions. From data engineering to autonomous evaluation, we power the next generation of intelligent automation and AI innovation.",
+    "Trusted by world class companies. Gauge AI delivers high quality training data for AI applications such as driving cars,mapping, AR/AV and many more. From data engineering to autonomous evaluation, we power the next generation of intelligent automation and AI innovation.",
   keywords:
     "AI platform, enterprise AI solutions, data engineering, machine learning platform, AI automation, intelligent automation, AI infrastructure, data labeling, model evaluation, AI tools",
   openGraph: {
     title: "Gauge - Enterprise AI Solutions & Data Engineering Platform",
     description:
       "Transform your business with Gauge's enterprise-grade AI solutions. Power the next generation of intelligent automation.",
-    url: "https://gauge.ai",
+    url: "https://gauge.to",
     type: "website",
     images: [
       {
@@ -40,24 +40,24 @@ export const metadata: Metadata = {
     images: ["/images/og-home.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai",
+    canonical: "https://gauge.to",
   },
 };
 
 export default function Home() {
   return (
     <>
-      <HeroSection/>
-      <FullStackHero/>
-      <AiEngineStack/>
-      <AiPartners/>
-      <AgenticSolutionsSection/>
-      <FrontierResearchSlider/>
-      <PoweringFrontierAI/>
-      <CustomerTestimonialHeader/>
-      <CustomerQuoteCard/>
-      <CaseStudiesSlider/>
-      <FinalCTATrustSection/>
+      <HeroSection />
+      <FullStackHero />
+      <AiEngineStack />
+      <AiPartners />
+      <AgenticSolutionsSection />
+      <FrontierResearchSlider />
+      <PoweringFrontierAI />
+      <CustomerTestimonialHeader />
+      <CustomerQuoteCard />
+      <CaseStudiesSlider />
+      <FinalCTATrustSection />
     </>
   );
 }

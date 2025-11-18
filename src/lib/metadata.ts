@@ -13,7 +13,7 @@ export interface SEOConfig {
   modifiedTime?: string;
 }
 
-const SITE_URL = "https://gauge.ai"; // Update with your actual domain
+const SITE_URL = "https://gauge.to"; // Update with your actual domain
 const SITE_NAME = "Gauge";
 const DEFAULT_OG_IMAGE = "/images/og-default.png"; // Update with actual OG image path
 
@@ -32,7 +32,9 @@ export function generateMetadata(config: SEOConfig): Metadata {
   } = config;
 
   const fullTitle = title === SITE_NAME ? title : `${title} | ${SITE_NAME}`;
-  const imageUrl = ogImage.startsWith("http") ? ogImage : `${SITE_URL}${ogImage}`;
+  const imageUrl = ogImage.startsWith("http")
+    ? ogImage
+    : `${SITE_URL}${ogImage}`;
 
   return {
     title: fullTitle,

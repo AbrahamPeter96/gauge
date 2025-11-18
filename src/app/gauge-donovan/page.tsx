@@ -1,13 +1,13 @@
-import { Metadata } from 'next'
-import AIFoundationSection from '@/components/ScaleDonovan/AIFoundationSection'
-import DonovanHeroSection from '@/components/ScaleDonovan/DonovanHeroSection'
-import FinalCTATrustSection from '@/components/ScaleDonovan/FinalCTA'
-import ProductOverviewSection from '@/components/ScaleDonovan/ProductOverviewSection'
-import SupportedEnvironments from '@/components/ScaleDonovan/SupportedEnvironments'
-import TrustedBySection from '@/components/ScaleDonovan/TrustedBySection'
-import WhyScaleSection from '@/components/ScaleDonovan/WhyScaleSection'
-import React from 'react'
-import { generateProductSchema } from '@/lib/metadata'
+import { Metadata } from "next";
+import AIFoundationSection from "@/components/ScaleDonovan/AIFoundationSection";
+import DonovanHeroSection from "@/components/ScaleDonovan/DonovanHeroSection";
+import FinalCTATrustSection from "@/components/ScaleDonovan/FinalCTA";
+import ProductOverviewSection from "@/components/ScaleDonovan/ProductOverviewSection";
+import SupportedEnvironments from "@/components/ScaleDonovan/SupportedEnvironments";
+import TrustedBySection from "@/components/ScaleDonovan/TrustedBySection";
+import WhyScaleSection from "@/components/ScaleDonovan/WhyScaleSection";
+import React from "react";
+import { generateProductSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: "Gauge Donovan - AI Agent Platform for Autonomous Operations",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Gauge Donovan - AI Agent Platform for Autonomous Operations",
     description:
       "Deploy intelligent AI agents for autonomous operations. Build, deploy, and manage AI agents across multiple environments.",
-    url: "https://gauge.ai/gauge-donovan",
+    url: "https://gauge.to/gauge-donovan",
     type: "website",
     images: [
       {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     images: ["/images/og-donovan.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/gauge-donovan",
+    canonical: "https://gauge.to/gauge-donovan",
   },
 };
 
@@ -46,29 +46,29 @@ const donovanProductSchema = generateProductSchema({
   name: "Gauge Donovan",
   description:
     "AI agent platform for building, deploying, and managing autonomous AI agents across multiple environments. Features intelligent orchestration, trusted AI foundation, and enterprise-grade security.",
-  image: "https://gauge.ai/images/donovan-product.png",
+  image: "https://gauge.to/images/donovan-product.png",
   brand: "Gauge",
-  url: "https://gauge.ai/gauge-donovan",
+  url: "https://gauge.to/gauge-donovan",
 });
 
 function page() {
   return (
     <>
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(donovanProductSchema),
-      }}
-    />
-    <DonovanHeroSection/>
-    <TrustedBySection/>
-    <ProductOverviewSection/>
-    <AIFoundationSection/>
-    <WhyScaleSection/>
-    <SupportedEnvironments/>
-    <FinalCTATrustSection/>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(donovanProductSchema),
+        }}
+      />
+      <DonovanHeroSection />
+      <TrustedBySection />
+      <ProductOverviewSection />
+      <AIFoundationSection />
+      <WhyScaleSection />
+      <SupportedEnvironments />
+      <FinalCTATrustSection />
     </>
-  )
+  );
 }
 
-export default page
+export default page;

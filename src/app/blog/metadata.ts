@@ -10,7 +10,7 @@ export const blogMetadata: Metadata = {
     title: "AI Blog - Insights, Updates & Technology Articles | Gauge",
     description:
       "Latest AI insights, company updates, and technology articles from Gauge. Machine learning trends and enterprise AI solutions.",
-    url: "https://gauge.ai/blog",
+    url: "https://gauge.to/blog",
     type: "website",
     images: [
       {
@@ -29,6 +29,6 @@ export const blogMetadata: Metadata = {
     images: ["/images/og-blog.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/blog",
+    canonical: "https://gauge.to/blog",
   },
 };

@@ -1,14 +1,14 @@
-import { Metadata } from 'next'
-import AboutHero from '@/components/About/AboutHero'
-import CareersCTA from '@/components/About/CareersCTA'
-import CoreValues from '@/components/About/CoreValues'
-import NewsSection from '@/components/About/NewsSection'
-import StatsSection from '@/components/About/StatsSection'
-import React from 'react'
-import CareersSection from '@/components/About/CareerSection'
-import FinalCTA from '@/components/Enterprise/FinalCTA'
-import FinalCTAAbout from '@/components/About/FinalCTAAbout'
-import OurTeamComponent from '@/components/About/OurTeam'
+import { Metadata } from "next";
+import AboutHero from "@/components/About/AboutHero";
+import CareersCTA from "@/components/About/CareersCTA";
+import CoreValues from "@/components/About/CoreValues";
+import NewsSection from "@/components/About/NewsSection";
+import StatsSection from "@/components/About/StatsSection";
+import React from "react";
+import CareersSection from "@/components/About/CareerSection";
+import FinalCTA from "@/components/Enterprise/FinalCTA";
+import FinalCTAAbout from "@/components/About/FinalCTAAbout";
+import OurTeamComponent from "@/components/About/OurTeam";
 
 export const metadata: Metadata = {
   title: "About Gauge - Leading AI Innovation & Enterprise Solutions",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "About Gauge - Leading AI Innovation & Enterprise Solutions",
     description:
       "Meet the team behind Gauge and discover how we're transforming enterprise AI. Join us in shaping the future of artificial intelligence.",
-    url: "https://gauge.ai/about",
+    url: "https://gauge.to/about",
     type: "website",
     images: [
       {
@@ -39,22 +39,22 @@ export const metadata: Metadata = {
     images: ["/images/og-about.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/about",
+    canonical: "https://gauge.to/about",
   },
 };
 
 function page() {
   return (
     <>
-    <AboutHero />
-    <OurTeamComponent/>
-    <StatsSection/>
-    <CoreValues />
-    <NewsSection />
-    <CareersSection/>
-    <FinalCTAAbout/>
+      <AboutHero />
+      <OurTeamComponent />
+      <StatsSection />
+      <CoreValues />
+      <NewsSection />
+      <CareersSection />
+      <FinalCTAAbout />
     </>
-  )
+  );
 }
 
-export default page
+export default page;

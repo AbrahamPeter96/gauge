@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Gauge" }],
   creator: "Gauge",
   publisher: "Gauge",
-  metadataBase: new URL("https://gauge.ai"), // Update with actual domain
+  metadataBase: new URL("https://gauge.to"), // Update with actual domain
   alternates: {
     canonical: "/",
   },
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://gauge.ai",
+    url: "https://gauge.to",
     siteName: "Gauge",
     title: "Gauge - AI-Powered Solutions for Enterprise",
     description:
@@ -91,8 +91,8 @@ export const metadata: Metadata = {
 // Generate Organization Schema
 const organizationSchema = generateOrganizationSchema({
   name: "Gauge",
-  url: "https://gauge.ai",
-  logo: "https://gauge.ai/images/logo.png", // Update with actual logo path
+  url: "https://gauge.to",
+  logo: "https://gauge.to/images/logo.png", // Update with actual logo path
   description:
     "Gauge is a leading provider of enterprise AI solutions, specializing in data engineering, autonomous evaluation, and intelligent automation technologies.",
   sameAs: [

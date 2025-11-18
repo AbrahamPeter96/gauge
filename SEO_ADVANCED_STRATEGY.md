@@ -12,16 +12,16 @@ This document provides advanced SEO strategies, performance optimizations, and c
 
 #### Primary Keywords (Target Volume: High)
 
-| Keyword | Search Intent | Current Targeting | Priority |
-|---------|--------------|-------------------|----------|
-| AI platform | Informational/Commercial | Home, Enterprise | High |
-| Enterprise AI solutions | Commercial | Home, Enterprise | High |
-| Data labeling platform | Commercial | Data Engineer page | High |
-| AI model evaluation | Commercial/Informational | Evaluation page | High |
-| AI agents platform | Commercial | Donovan page | High |
-| Government AI | Commercial | Government page | Medium |
-| LLM testing | Informational/Commercial | Evaluation page | Medium |
-| AI data annotation | Commercial | Data Engineer page | Medium |
+| Keyword                 | Search Intent            | Current Targeting  | Priority |
+| ----------------------- | ------------------------ | ------------------ | -------- |
+| AI platform             | Informational/Commercial | Home, Enterprise   | High     |
+| Enterprise AI solutions | Commercial               | Home, Enterprise   | High     |
+| Data labeling platform  | Commercial               | Data Engineer page | High     |
+| AI model evaluation     | Commercial/Informational | Evaluation page    | High     |
+| AI agents platform      | Commercial               | Donovan page       | High     |
+| Government AI           | Commercial               | Government page    | Medium   |
+| LLM testing             | Informational/Commercial | Evaluation page    | Medium   |
+| AI data annotation      | Commercial               | Data Engineer page | Medium   |
 
 #### Secondary Keywords (Target Volume: Medium)
 
@@ -49,17 +49,20 @@ This document provides advanced SEO strategies, performance optimizations, and c
 #### Missing High-Value Content
 
 1. **Industry-Specific Landing Pages**
+
    - Healthcare AI Solutions
    - Financial Services AI
    - Retail & E-commerce AI
    - Manufacturing AI
 
 2. **Comparison Content**
+
    - Gauge vs Scale AI
    - Gauge vs Labelbox
    - Gauge vs Amazon SageMaker Ground Truth
 
 3. **Educational Resources**
+
    - "What is Data Labeling?"
    - "AI Model Evaluation Guide"
    - "How to Build AI Agents"
@@ -76,17 +79,20 @@ This document provides advanced SEO strategies, performance optimizations, and c
 #### Current Performance Recommendations
 
 **Largest Contentful Paint (LCP) - Target: < 2.5s**
+
 - Preload critical images
 - Optimize hero section images
 - Use AVIF/WebP format
 - Implement lazy loading below the fold
 
 **First Input Delay (FID) - Target: < 100ms**
+
 - Code-split JavaScript
 - Defer non-critical scripts
 - Optimize Framer Motion animations
 
 **Cumulative Layout Shift (CLS) - Target: < 0.1**
+
 - Set explicit width/height on images
 - Reserve space for dynamic content
 - Avoid inserting content above existing content
@@ -94,10 +100,12 @@ This document provides advanced SEO strategies, performance optimizations, and c
 ### 1.4 Mobile SEO Strategy
 
 **Current State:**
+
 - Responsive design ✅
 - Mobile-friendly navigation ✅
 
 **Recommendations:**
+
 - Test with Google Mobile-Friendly Test
 - Optimize tap targets (min 48x48px)
 - Reduce mobile page weight
@@ -106,6 +114,7 @@ This document provides advanced SEO strategies, performance optimizations, and c
 ### 1.5 International SEO (Future)
 
 If expanding globally:
+
 - Implement hreflang tags
 - Create market-specific landing pages
 - Use ccTLDs or subdirectories (/uk/, /de/)
@@ -142,7 +151,7 @@ export const advancedMetaTags: Metadata = {
   // App Links (for mobile deep linking)
   appLinks: {
     web: {
-      url: "https://gauge.ai",
+      url: "https://gauge.to",
       should_fallback: true,
     },
   },
@@ -189,7 +198,7 @@ export const metadata: Metadata = {
     title: "Pricing & Plans - Gauge AI Solutions",
     description:
       "Transparent pricing for enterprise AI solutions. Free trial available.",
-    url: "https://gauge.ai/pricing",
+    url: "https://gauge.to/pricing",
     type: "website",
     images: [
       {
@@ -201,7 +210,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://gauge.ai/pricing",
+    canonical: "https://gauge.to/pricing",
   },
 };
 
@@ -249,11 +258,11 @@ export const metadata: Metadata = {
     title: "Features - Gauge AI Platform Capabilities",
     description:
       "Powerful AI features for data labeling, evaluation, and autonomous agents.",
-    url: "https://gauge.ai/features",
+    url: "https://gauge.to/features",
     type: "website",
   },
   alternates: {
-    canonical: "https://gauge.ai/features",
+    canonical: "https://gauge.to/features",
   },
 };
 ```
@@ -264,7 +273,11 @@ export const metadata: Metadata = {
 // src/app/blog/[slug]/page.tsx
 import { generateArticleSchema } from "@/lib/metadata";
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: { slug: string };
+}): Promise<Metadata> {
   // Fetch blog post data
   const post = await getBlogPost(params.slug);
 
@@ -276,7 +289,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     openGraph: {
       title: post.title,
       description: post.excerpt,
-      url: `https://gauge.ai/blog/${params.slug}`,
+      url: `https://gauge.to/blog/${params.slug}`,
       type: "article",
       publishedTime: post.publishedDate,
       modifiedTime: post.modifiedDate,
@@ -298,7 +311,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       images: [post.featuredImage],
     },
     alternates: {
-      canonical: `https://gauge.ai/blog/${params.slug}`,
+      canonical: `https://gauge.to/blog/${params.slug}`,
     },
   };
 }
@@ -311,7 +324,7 @@ const articleSchema = generateArticleSchema({
   datePublished: post.publishedDate,
   dateModified: post.modifiedDate,
   author: post.author,
-  url: `https://gauge.ai/blog/${params.slug}`,
+  url: `https://gauge.to/blog/${params.slug}`,
 });
 ```
 
@@ -328,7 +341,7 @@ Your current robots.ts is good. Here are additional considerations:
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://gauge.ai";
+  const baseUrl = "https://gauge.to";
 
   return {
     rules: [
@@ -416,7 +429,7 @@ type ImageSitemap = Array<{
 }>;
 
 export default function sitemapImages(): ImageSitemap {
-  const baseUrl = "https://gauge.ai";
+  const baseUrl = "https://gauge.to";
 
   return [
     {
@@ -425,7 +438,8 @@ export default function sitemapImages(): ImageSitemap {
         {
           loc: `${baseUrl}/images/hero-home.png`,
           title: "Gauge AI Platform Dashboard",
-          caption: "Enterprise AI solutions for data engineering and model evaluation",
+          caption:
+            "Enterprise AI solutions for data engineering and model evaluation",
         },
       ],
     },
@@ -495,7 +509,11 @@ const nextConfig = {
 // src/components/Breadcrumbs.tsx
 import { generateBreadcrumbSchema } from "@/lib/metadata";
 
-export function Breadcrumbs({ items }: { items: Array<{ name: string; url: string }> }) {
+export function Breadcrumbs({
+  items,
+}: {
+  items: Array<{ name: string; url: string }>;
+}) {
   const breadcrumbSchema = generateBreadcrumbSchema(items);
 
   return (
@@ -612,7 +630,7 @@ Your current sitemap is excellent. Here's an expanded version with more routes:
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://gauge.ai";
+  const baseUrl = "https://gauge.to";
   const currentDate = new Date();
 
   // Main pages
@@ -783,6 +801,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 For each page, ensure:
 
 **Content Structure:**
+
 - [ ] Single H1 tag (matches or closely matches title tag)
 - [ ] Logical heading hierarchy (H1 → H2 → H3)
 - [ ] Keyword in first 100 words
@@ -791,12 +810,14 @@ For each page, ensure:
 - [ ] External links to authoritative sources (1-2)
 
 **Multimedia:**
+
 - [ ] Images have descriptive alt text
 - [ ] Videos have transcripts
 - [ ] Images are compressed (WebP/AVIF)
 - [ ] Lazy loading for below-the-fold images
 
 **User Experience:**
+
 - [ ] Clear call-to-action (CTA)
 - [ ] Mobile responsive
 - [ ] Fast load time (< 3s)
@@ -808,6 +829,7 @@ For each page, ensure:
 **Current Issue:** Many images lack alt text
 
 **Best Practices:**
+
 ```typescript
 // Bad
 <Image src="/logo.png" alt="logo" />
@@ -830,22 +852,26 @@ For each page, ensure:
 **Hub and Spoke Model:**
 
 **Hub Pages (High Authority):**
+
 - Home
 - Enterprise
 - Products Overview
 
 **Spoke Pages (Supporting Content):**
+
 - Individual product pages
 - Blog posts
 - Case studies
 - Resources
 
 **Link Each Blog Post To:**
+
 - 1-2 product pages (relevant context)
 - 1-2 other blog posts (related topics)
 - 1 case study (social proof)
 
 **Example Internal Link HTML:**
+
 ```html
 <!-- Descriptive anchor text -->
 <a href="/gauge-data-engineer">
@@ -863,12 +889,12 @@ For each page, ensure:
 
 ```typescript
 // scripts/optimize-images.ts
-import sharp from 'sharp';
-import fs from 'fs';
-import path from 'path';
+import sharp from "sharp";
+import fs from "fs";
+import path from "path";
 
-const INPUT_DIR = './public/images';
-const OUTPUT_DIR = './public/images-optimized';
+const INPUT_DIR = "./public/images";
+const OUTPUT_DIR = "./public/images-optimized";
 
 async function optimizeImages() {
   const files = fs.readdirSync(INPUT_DIR);
@@ -877,7 +903,10 @@ async function optimizeImages() {
     if (!/\.(jpg|jpeg|png)$/i.test(file)) continue;
 
     const inputPath = path.join(INPUT_DIR, file);
-    const outputPath = path.join(OUTPUT_DIR, file.replace(/\.(jpg|jpeg|png)$/i, '.webp'));
+    const outputPath = path.join(
+      OUTPUT_DIR,
+      file.replace(/\.(jpg|jpeg|png)$/i, ".webp")
+    );
 
     await sharp(inputPath)
       .webp({ quality: 80 })
@@ -931,16 +960,19 @@ const nextConfig = {
 **High-Value Content Ideas:**
 
 1. **Original Research**
+
    - "State of Enterprise AI 2025"
    - "AI Training Data Quality Benchmark"
    - "LLM Evaluation Survey Results"
 
 2. **Interactive Tools**
+
    - AI ROI Calculator
    - Data Labeling Cost Estimator
    - Model Performance Comparison Tool
 
 3. **Industry Reports**
+
    - "Government AI Adoption Report"
    - "Enterprise AI Trends"
 
@@ -951,12 +983,14 @@ const nextConfig = {
 ### 7.2 Outreach Strategy
 
 **Target Publications:**
+
 - TechCrunch, VentureBeat (news)
 - Towards Data Science, Medium (technical)
 - Harvard Business Review (enterprise)
 - Federal News Network (government)
 
 **Link-Worthy Assets:**
+
 - Case studies with metrics
 - Original data/research
 - Expert insights
@@ -973,24 +1007,24 @@ If Gauge has physical offices:
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Gauge",
-  "url": "https://gauge.ai",
-  "logo": "https://gauge.ai/images/logo.png",
-  "address": {
+  name: "Gauge",
+  url: "https://gauge.to",
+  logo: "https://gauge.to/images/logo.png",
+  address: {
     "@type": "PostalAddress",
-    "streetAddress": "650 Townsend Street",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94103",
-    "addressCountry": "US"
+    streetAddress: "650 Townsend Street",
+    addressLocality: "San Francisco",
+    addressRegion: "CA",
+    postalCode: "94103",
+    addressCountry: "US",
   },
-  "geo": {
+  geo: {
     "@type": "GeoCoordinates",
-    "latitude": 37.7749,
-    "longitude": -122.4194
+    latitude: 37.7749,
+    longitude: -122.4194,
   },
-  "telephone": "+1-XXX-XXX-XXXX",
-  "openingHours": "Mo-Fr 09:00-17:00",
+  telephone: "+1-XXX-XXX-XXXX",
+  openingHours: "Mo-Fr 09:00-17:00",
 };
 ```
 
@@ -1002,7 +1036,11 @@ const organizationSchema = {
 
 ```typescript
 // src/app/layout.tsx (Add GTM)
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="en">
       <head>
@@ -1039,6 +1077,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 ### 9.2 Event Tracking for SEO
 
 Track these events:
+
 - Demo requests
 - Form submissions
 - PDF downloads
@@ -1054,10 +1093,12 @@ Track these events:
 ### 10.1 Key Metrics to Track
 
 **Rankings:**
+
 - Track 20-30 target keywords weekly
 - Tools: Google Search Console, Ahrefs, SEMrush
 
 **Traffic:**
+
 - Organic sessions
 - Pages per session
 - Bounce rate
@@ -1065,6 +1106,7 @@ Track these events:
 - Conversion rate
 
 **Technical Health:**
+
 - Crawl errors
 - Indexation status
 - Core Web Vitals
@@ -1072,6 +1114,7 @@ Track these events:
 - Security issues
 
 **Backlinks:**
+
 - New/lost backlinks
 - Domain authority growth
 - Referring domains
@@ -1083,27 +1126,32 @@ Track these events:
 # Gauge SEO Report - [Month Year]
 
 ## Executive Summary
+
 - Total organic traffic: [X] (+/- Y%)
 - Keyword rankings: [Top 10: X, Top 3: Y]
 - New backlinks: [Z]
 - Core Web Vitals: [Pass/Fail]
 
 ## Traffic Analysis
+
 - Top performing pages
 - Traffic sources breakdown
 - Geographic distribution
 
 ## Rankings
+
 - Improved keywords (top 10)
 - Declined keywords
 - New ranking opportunities
 
 ## Technical Issues
+
 - Crawl errors fixed
 - New issues detected
 - Recommendations
 
 ## Next Month Goals
+
 - Publish X blog posts
 - Acquire Y backlinks
 - Improve Z metric
@@ -1114,6 +1162,7 @@ Track these events:
 ## Section 11: Quick Win Checklist
 
 ### Immediate (This Week)
+
 - [ ] Create 1200x630px OG images for all pages
 - [ ] Add Google Search Console verification
 - [ ] Update social media handles in metadata
@@ -1121,6 +1170,7 @@ Track these events:
 - [ ] Fix any broken links
 
 ### Short-term (This Month)
+
 - [ ] Add alt text to all images
 - [ ] Create pricing page with schema
 - [ ] Implement FAQ section with schema
@@ -1128,6 +1178,7 @@ Track these events:
 - [ ] Set up Google Analytics 4
 
 ### Medium-term (Next 3 Months)
+
 - [ ] Create 10+ high-quality blog posts
 - [ ] Build 20+ quality backlinks
 - [ ] Implement blog post pages with dynamic metadata
@@ -1135,6 +1186,7 @@ Track these events:
 - [ ] Optimize Core Web Vitals
 
 ### Long-term (6-12 Months)
+
 - [ ] Rank for 50+ target keywords
 - [ ] Achieve DA 50+
 - [ ] 10,000+ monthly organic visitors
@@ -1146,12 +1198,14 @@ Track these events:
 ## Conclusion
 
 Your SEO foundation is excellent. Focus on:
+
 1. **Content creation** - Blog posts, case studies, guides
 2. **Link building** - Outreach, PR, partnerships
 3. **Performance** - Core Web Vitals optimization
 4. **Monitoring** - Track, measure, iterate
 
 The strategy outlined here will help Gauge achieve:
+
 - Top 3 rankings for target keywords
 - 10x increase in organic traffic
 - Authority in the enterprise AI space

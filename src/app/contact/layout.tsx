@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Contact Gauge - Get in Touch with Our AI Team",
     description:
       "Contact Gauge for AI solutions, support, partnerships, or press inquiries. Our expert team is here to help.",
-    url: "https://gauge.ai/contact",
+    url: "https://gauge.to/contact",
     type: "website",
     images: [
       {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     images: ["/images/og-contact.png"],
   },
   alternates: {
-    canonical: "https://gauge.ai/contact",
+    canonical: "https://gauge.to/contact",
   },
   robots: {
     index: true,

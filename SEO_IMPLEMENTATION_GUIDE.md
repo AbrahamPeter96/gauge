@@ -35,6 +35,7 @@ This document outlines the comprehensive SEO implementation completed for the Ga
 ### SEO Score Before vs After
 
 **Before:**
+
 - Generic metadata (title: "Gauge", description: "Guage AI")
 - No page-specific meta tags
 - No structured data
@@ -42,6 +43,7 @@ This document outlines the comprehensive SEO implementation completed for the Ga
 - Missing Open Graph and Twitter Cards
 
 **After:**
+
 - Unique, keyword-optimized metadata for every page
 - Complete structured data implementation
 - Dynamic sitemap with proper priority and change frequency
@@ -55,6 +57,7 @@ This document outlines the comprehensive SEO implementation completed for the Ga
 ### New Files Created
 
 1. **`src/lib/metadata.ts`** - Metadata utility library
+
    - `generateMetadata()` - Main metadata generation function
    - `generateOrganizationSchema()` - Organization JSON-LD
    - `generateProductSchema()` - Product JSON-LD
@@ -63,14 +66,16 @@ This document outlines the comprehensive SEO implementation completed for the Ga
    - `generateBreadcrumbSchema()` - Breadcrumb JSON-LD
 
 2. **`src/app/sitemap.ts`** - Dynamic XML sitemap
+
    - All 16 main routes
    - 5 dynamic customer case study routes
    - Proper priorities (1.0 for homepage, 0.9 for products)
    - Change frequencies (weekly for blog, monthly for products)
 
 3. **`src/app/robots.ts`** - Robots.txt configuration
+
    - Allows all search engines to crawl public pages
-   - Blocks: /api/, /login/, /_next/, /admin/, /*.json$, /private/
+   - Blocks: /api/, /login/, /\_next/, /admin/, /\*.json$, /private/
    - Blocks AI crawlers: GPTBot, ChatGPT-User, CCBot, anthropic-ai, Claude-Web
    - References sitemap.xml
 
@@ -83,6 +88,7 @@ This document outlines the comprehensive SEO implementation completed for the Ga
 ### Files Modified
 
 #### Root Layout
+
 - **`src/app/layout.tsx`**
   - Fixed metadata typo
   - Added comprehensive default metadata with Open Graph and Twitter Cards
@@ -91,6 +97,7 @@ This document outlines the comprehensive SEO implementation completed for the Ga
   - Added icons and manifest references
 
 #### Page Files (Added Metadata Exports)
+
 1. `src/app/page.tsx` (Home)
 2. `src/app/about/page.tsx`
 3. `src/app/enterprise/page.tsx` (+ Product schema)
@@ -110,24 +117,25 @@ This document outlines the comprehensive SEO implementation completed for the Ga
 
 All pages now have unique, keyword-optimized meta titles and descriptions:
 
-| Page | Title Length | Description Length | Keywords |
-|------|--------------|-------------------|----------|
-| Home | 60 chars | 158 chars | ✅ AI platform, enterprise AI, data engineering |
-| About | 58 chars | 155 chars | ✅ AI company, AI team, careers |
-| Enterprise | 56 chars | 160 chars | ✅ enterprise AI, business AI, automation |
-| Government | 62 chars | 159 chars | ✅ government AI, public sector, GovTech |
-| Data Engineer | 59 chars | 157 chars | ✅ data labeling, annotation, training data |
-| Donovan | 61 chars | 158 chars | ✅ AI agents, autonomous AI, agent platform |
-| Evaluation | 60 chars | 159 chars | ✅ AI evaluation, LLM testing, model testing |
-| Research | 42 chars | 160 chars | ✅ AI research, LLM leaderboards, publications |
-| Blog | 62 chars | 155 chars | ✅ AI blog, insights, technology articles |
-| Customers | 52 chars | 160 chars | ✅ customer stories, case studies, testimonials |
-| Contact | 50 chars | 157 chars | ✅ contact us, support, partnerships |
-| Demo | 48 chars | 160 chars | ✅ book demo, schedule demo, AI consultation |
-| Privacy | 27 chars | 159 chars | ✅ privacy policy, data protection, GDPR |
-| Terms | 34 chars | 158 chars | ✅ terms of service, user agreement |
+| Page          | Title Length | Description Length | Keywords                                        |
+| ------------- | ------------ | ------------------ | ----------------------------------------------- |
+| Home          | 60 chars     | 158 chars          | ✅ AI platform, enterprise AI, data engineering |
+| About         | 58 chars     | 155 chars          | ✅ AI company, AI team, careers                 |
+| Enterprise    | 56 chars     | 160 chars          | ✅ enterprise AI, business AI, automation       |
+| Government    | 62 chars     | 159 chars          | ✅ government AI, public sector, GovTech        |
+| Data Engineer | 59 chars     | 157 chars          | ✅ data labeling, annotation, training data     |
+| Donovan       | 61 chars     | 158 chars          | ✅ AI agents, autonomous AI, agent platform     |
+| Evaluation    | 60 chars     | 159 chars          | ✅ AI evaluation, LLM testing, model testing    |
+| Research      | 42 chars     | 160 chars          | ✅ AI research, LLM leaderboards, publications  |
+| Blog          | 62 chars     | 155 chars          | ✅ AI blog, insights, technology articles       |
+| Customers     | 52 chars     | 160 chars          | ✅ customer stories, case studies, testimonials |
+| Contact       | 50 chars     | 157 chars          | ✅ contact us, support, partnerships            |
+| Demo          | 48 chars     | 160 chars          | ✅ book demo, schedule demo, AI consultation    |
+| Privacy       | 27 chars     | 159 chars          | ✅ privacy policy, data protection, GDPR        |
+| Terms         | 34 chars     | 158 chars          | ✅ terms of service, user agreement             |
 
 **Best Practices Followed:**
+
 - Titles: 50-60 characters (optimal for Google)
 - Descriptions: 150-160 characters
 - Keyword-rich but natural language
@@ -142,7 +150,7 @@ All pages have complete Open Graph implementation:
 openGraph: {
   type: "website" | "product" | "article",
   locale: "en_US",
-  url: "https://gauge.ai/[page]",
+  url: "https://gauge.to/[page]",
   title: "Page-specific title",
   description: "Page-specific description",
   siteName: "Gauge",
@@ -180,11 +188,12 @@ All pages have canonical URLs configured:
 
 ```typescript
 alternates: {
-  canonical: "https://gauge.ai/[page]",
+  canonical: "https://gauge.to/[page]",
 }
 ```
 
 **Benefits:**
+
 - Prevents duplicate content issues
 - Consolidates link equity
 - Helps search engines understand preferred URLs
@@ -198,8 +207,8 @@ alternates: {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Gauge",
-  "url": "https://gauge.ai",
-  "logo": "https://gauge.ai/images/logo.png",
+  "url": "https://gauge.to",
+  "logo": "https://gauge.to/images/logo.png",
   "description": "Leading provider of enterprise AI solutions...",
   "sameAs": [
     "https://www.linkedin.com/company/gauge",
@@ -222,16 +231,17 @@ alternates: {
   "@type": "Product",
   "name": "Gauge Enterprise AI Solutions",
   "description": "Comprehensive AI platform for...",
-  "image": "https://gauge.ai/images/enterprise-product.png",
+  "image": "https://gauge.to/images/enterprise-product.png",
   "brand": {
     "@type": "Brand",
     "name": "Gauge"
   },
-  "url": "https://gauge.ai/enterprise"
+  "url": "https://gauge.to/enterprise"
 }
 ```
 
 **Pages with Product Schema:**
+
 - Enterprise
 - Government
 - Gauge Data Engineer
@@ -257,6 +267,7 @@ robots: {
 ```
 
 **Special Cases:**
+
 - Login page: `noindex, nofollow` (not yet implemented, see recommendations)
 
 ---
@@ -264,40 +275,45 @@ robots: {
 ## Page-by-Page SEO Summary
 
 ### Home Page (`/`)
+
 - **Meta Title:** Gauge - Enterprise AI Solutions & Data Engineering Platform
 - **Type:** Website
 - **Schema:** Organization (inherited from root)
-- **Canonical:** https://gauge.ai
+- **Canonical:** https://gauge.to
 - **Priority:** 1.0
 - **Change Frequency:** Monthly
 
 ### About Page (`/about`)
+
 - **Meta Title:** About Gauge - Leading AI Innovation & Enterprise Solutions
 - **Type:** Website
 - **Schema:** Organization (inherited)
-- **Canonical:** https://gauge.ai/about
+- **Canonical:** https://gauge.to/about
 - **Priority:** 0.8
 - **Change Frequency:** Monthly
 
 ### Enterprise Page (`/enterprise`)
+
 - **Meta Title:** Enterprise AI Solutions - Scale Your Business with Gauge
 - **Type:** Product
 - **Schema:** Product + Organization
-- **Canonical:** https://gauge.ai/enterprise
+- **Canonical:** https://gauge.to/enterprise
 - **Priority:** 0.9
 - **Change Frequency:** Monthly
 
 ### Government Page (`/government`)
+
 - **Meta Title:** Government AI Solutions - Secure & Compliant AI for Public Sector
 - **Type:** Product
 - **Schema:** Product + Organization
-- **Canonical:** https://gauge.ai/government
+- **Canonical:** https://gauge.to/government
 - **Priority:** 0.9
 - **Change Frequency:** Monthly
 
 ### Product Pages
 
 #### Gauge Data Engineer (`/gauge-data-engineer`)
+
 - **Meta Title:** Gauge Data Engineer - AI Data Labeling & Annotation Platform
 - **Type:** Product
 - **Schema:** Product
@@ -305,6 +321,7 @@ robots: {
 - **Priority:** 0.9
 
 #### Gauge Donovan (`/gauge-donovan`)
+
 - **Meta Title:** Gauge Donovan - AI Agent Platform for Autonomous Operations
 - **Type:** Product
 - **Schema:** Product
@@ -312,6 +329,7 @@ robots: {
 - **Priority:** 0.9
 
 #### Gauge Evaluation (`/gauge-evaluation`)
+
 - **Meta Title:** Gauge Evaluation - AI Model Testing & LLM Evaluation Platform
 - **Type:** Product
 - **Schema:** Product
@@ -319,6 +337,7 @@ robots: {
 - **Priority:** 0.9
 
 ### Research Page (`/research`)
+
 - **Meta Title:** AI Research & Innovation - Gauge Labs
 - **Type:** Website
 - **Keywords:** AI research, LLM leaderboards, AI publications
@@ -326,6 +345,7 @@ robots: {
 - **Change Frequency:** Weekly
 
 ### Blog Page (`/blog`)
+
 - **Meta Title:** AI Blog - Insights, Updates & Technology Articles | Gauge
 - **Type:** Website
 - **Keywords:** AI blog, machine learning blog, AI insights
@@ -334,6 +354,7 @@ robots: {
 - **Note:** Uses layout.tsx for metadata (client component page)
 
 ### Customers Page (`/customers`)
+
 - **Meta Title:** Customer Success Stories - Gauge AI Case Studies
 - **Type:** Website
 - **Keywords:** customer stories, case studies, success stories
@@ -342,6 +363,7 @@ robots: {
 - **Note:** Uses layout.tsx for metadata (client component page)
 
 ### Contact Page (`/contact`)
+
 - **Meta Title:** Contact Gauge - Get in Touch with Our AI Team
 - **Type:** Website
 - **Keywords:** contact us, support, sales inquiry
@@ -350,6 +372,7 @@ robots: {
 - **Note:** Uses layout.tsx for metadata (client component page)
 
 ### Demo Page (`/demo`)
+
 - **Meta Title:** Book a Demo - See Gauge AI Solutions in Action
 - **Type:** Website
 - **Keywords:** book demo, schedule demo, AI consultation
@@ -360,6 +383,7 @@ robots: {
 ### Legal Pages
 
 #### Privacy Policy (`/privacy`)
+
 - **Meta Title:** Privacy Policy - Gauge AI
 - **Type:** Website
 - **Keywords:** privacy policy, data protection, GDPR, CCPA
@@ -367,6 +391,7 @@ robots: {
 - **Change Frequency:** Yearly
 
 #### Terms and Conditions (`/terms`)
+
 - **Meta Title:** Terms and Conditions - Gauge AI
 - **Type:** Website
 - **Keywords:** terms of service, user agreement, legal terms
@@ -376,6 +401,7 @@ robots: {
 ### Dynamic Pages
 
 #### Customer Case Studies (`/customers/[slug]`)
+
 - **Routes:** 5 dynamic routes
   - `/customers/time-project`
   - `/customers/optimus-autonomous`
@@ -395,6 +421,7 @@ robots: {
 **Location:** `src/app/sitemap.ts`
 
 **Features:**
+
 - Dynamic generation using Next.js 15.5 metadata API
 - Proper XML format
 - All 21 routes included (16 main + 5 customer pages)
@@ -403,10 +430,12 @@ robots: {
 - ISO 8601 date format for lastModified
 
 **Accessing the Sitemap:**
-- URL: `https://gauge.ai/sitemap.xml`
+
+- URL: `https://gauge.to/sitemap.xml`
 - Generated automatically on build
 
 **Priorities Used:**
+
 - 1.0 - Homepage
 - 0.9 - Main product pages (Enterprise, Government, Data Engineer, Donovan, Evaluation)
 - 0.8 - About, Customers
@@ -445,11 +474,12 @@ Disallow: /
 User-agent: Claude-Web
 Disallow: /
 
-Sitemap: https://gauge.ai/sitemap.xml
-Host: https://gauge.ai
+Sitemap: https://gauge.to/sitemap.xml
+Host: https://gauge.to
 ```
 
 **Why Block AI Crawlers:**
+
 - Protects proprietary content from being used to train AI models
 - Prevents unauthorized data scraping
 - Industry best practice for commercial websites
@@ -459,10 +489,11 @@ Host: https://gauge.ai
 **Configuration:** `src/app/layout.tsx`
 
 ```typescript
-metadataBase: new URL("https://gauge.ai")
+metadataBase: new URL("https://gauge.to");
 ```
 
 **Purpose:**
+
 - Resolves relative URLs in metadata
 - Required for Open Graph images
 - Ensures consistent absolute URLs
@@ -478,6 +509,7 @@ verification: {
 ```
 
 **Action Required:**
+
 - Add Google Search Console verification code
 - Optionally add Bing, Yandex verification
 
@@ -488,6 +520,7 @@ verification: {
 ### Immediate Actions (High Priority)
 
 1. **Create Open Graph Images**
+
    - **Size:** 1200x630px
    - **Format:** PNG or JPEG
    - **Location:** `public/images/`
@@ -507,17 +540,20 @@ verification: {
      - `og-contact.png`
 
 2. **Update Social Media Handles**
+
    - Replace `@gaugeai` with actual Twitter/X handle
    - Update LinkedIn, GitHub URLs in Organization schema
    - File: `src/app/layout.tsx` (lines 99-101)
 
 3. **Add Google Search Console Verification**
+
    - Sign up for Google Search Console
    - Get verification code
    - Add to `src/app/layout.tsx` line 79
 
 4. **Update Domain URL**
-   - Replace `https://gauge.ai` with actual production domain
+
+   - Replace `https://gauge.to` with actual production domain
    - Files to update:
      - `src/lib/metadata.ts` (line 13)
      - `src/app/layout.tsx` (line 37)
@@ -539,7 +575,11 @@ verification: {
    - Example implementation:
 
 ```typescript
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: { slug: string };
+}): Promise<Metadata> {
   const customer = getCustomerBySlug(params.slug); // Implement this function
 
   return {
@@ -548,7 +588,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     openGraph: {
       title: `${customer.name} Success Story`,
       description: customer.description,
-      url: `https://gauge.ai/customers/${params.slug}`,
+      url: `https://gauge.to/customers/${params.slug}`,
       type: "article",
     },
   };
@@ -556,6 +596,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 ```
 
 7. **Add Alt Text to Images**
+
    - Audit all image components
    - Add descriptive alt attributes
    - Priority areas:
@@ -577,7 +618,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   "@type": "BlogPosting",
   "headline": "Blog Post Title",
   "description": "Post description",
-  "image": "https://gauge.ai/blog/post-image.png",
+  "image": "https://gauge.to/blog/post-image.png",
   "datePublished": "2025-01-01",
   "dateModified": "2025-01-01",
   "author": {
@@ -589,13 +630,14 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     "name": "Gauge",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://gauge.ai/images/logo.png"
+      "url": "https://gauge.to/images/logo.png"
     }
   }
 }
 ```
 
 9. **Header Tag Hierarchy Audit**
+
    - Ensure single H1 per page
    - Proper nesting: H1 → H2 → H3 → H4
    - No skipped levels
@@ -610,24 +652,29 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 ### Low Priority (Enhancements)
 
 11. **Add FAQ Schema**
+
     - Identify pages with FAQs
     - Implement FAQ schema
     - Helps with Google rich snippets
 
 12. **Implement Breadcrumb Schema**
+
     - Add breadcrumb navigation UI
     - Add BreadcrumbList schema
     - Improves navigation understanding
 
 13. **Add LocalBusiness Schema (if applicable)**
+
     - If Gauge has physical offices
     - Helps with local search
 
 14. **Create XML Sitemap for Images**
+
     - Separate image sitemap
     - Helps Google discover images faster
 
 15. **Implement hreflang Tags (if international)**
+
     - If targeting multiple languages/regions
     - Add alternate language tags
 
@@ -644,23 +691,27 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 ### Regular Updates
 
 **Weekly:**
+
 - Monitor Google Search Console for crawl errors
 - Check new blog posts have proper metadata
 - Review search appearance in Google
 
 **Monthly:**
+
 - Update sitemap lastModified dates for changed pages
 - Review and update product page descriptions
 - Monitor page speed metrics
 - Check broken links
 
 **Quarterly:**
+
 - Audit meta descriptions for performance
 - Review and update keywords
 - Analyze top-performing pages
 - Update OG images if branding changes
 
 **Annually:**
+
 - Review entire SEO strategy
 - Update legal pages (Privacy, Terms)
 - Comprehensive site audit
@@ -699,22 +750,27 @@ When modifying pages:
 ### SEO Testing Tools
 
 **Before Deployment:**
+
 1. **Lighthouse (Chrome DevTools)**
+
    - Run SEO audit
    - Target score: 90+
    - Check: meta descriptions, titles, crawlability
 
 2. **Google Rich Results Test**
+
    - URL: https://search.google.com/test/rich-results
    - Test structured data
    - Verify Organization and Product schemas
 
 3. **Schema Markup Validator**
+
    - URL: https://validator.schema.org/
    - Paste JSON-LD code
    - Verify no errors
 
 4. **Open Graph Preview**
+
    - Facebook: https://developers.facebook.com/tools/debug/
    - Twitter: https://cards-dev.twitter.com/validator
    - LinkedIn: https://www.linkedin.com/post-inspector/
@@ -724,6 +780,7 @@ When modifying pages:
    - Ensure responsive design
 
 **After Deployment:**
+
 1. Submit sitemap to Google Search Console
 2. Request indexing for key pages
 3. Monitor index coverage
@@ -779,15 +836,15 @@ When modifying pages:
 
 ### Key Files and Their Purpose
 
-| File | Purpose |
-|------|---------|
-| `src/lib/metadata.ts` | Metadata utility functions and schema generators |
-| `src/app/layout.tsx` | Root layout with default metadata and Organization schema |
-| `src/app/sitemap.ts` | Dynamic XML sitemap generation |
-| `src/app/robots.ts` | Robots.txt configuration |
-| `src/app/page.tsx` | Home page with metadata |
-| `src/app/[page]/page.tsx` | Individual page metadata exports |
-| `src/app/[page]/layout.tsx` | Metadata for client component pages |
+| File                        | Purpose                                                   |
+| --------------------------- | --------------------------------------------------------- |
+| `src/lib/metadata.ts`       | Metadata utility functions and schema generators          |
+| `src/app/layout.tsx`        | Root layout with default metadata and Organization schema |
+| `src/app/sitemap.ts`        | Dynamic XML sitemap generation                            |
+| `src/app/robots.ts`         | Robots.txt configuration                                  |
+| `src/app/page.tsx`          | Home page with metadata                                   |
+| `src/app/[page]/page.tsx`   | Individual page metadata exports                          |
+| `src/app/[page]/layout.tsx` | Metadata for client component pages                       |
 
 ### Metadata API Reference
 
@@ -817,16 +874,19 @@ The Gauge website now has professional, comprehensive SEO implementation that fo
 With this implementation, the Gauge website should see:
 
 1. **Better Search Rankings**
+
    - Keyword-optimized titles and descriptions
    - Proper structured data helps Google understand content
    - Internal linking and hierarchy improvements
 
 2. **Improved Click-Through Rates**
+
    - Compelling meta descriptions
    - Rich snippets from structured data
    - Better social media previews
 
 3. **Enhanced Social Sharing**
+
    - Beautiful OG images (once created)
    - Optimized Twitter Cards
    - Professional appearance on LinkedIn
@@ -839,6 +899,7 @@ With this implementation, the Gauge website should see:
 ### Next Phase
 
 Focus on:
+
 1. Creating high-quality OG images
 2. Building quality backlinks
 3. Creating more content (blog posts, case studies)
